@@ -39,6 +39,5 @@ For release-specific changes, use the format:
 ---
 
 #### **Best Practices**
-1. Always create a new branch for your work. Avoid working directly on the main or release branches.
-2. Ensure branch names are concise but descriptive.
-3. Prefix the branch with the appropriate **type** and **scope** to clarify the purpose and impact of the changes.
+1. Always create a new branch for your work; avoid working directly on the main or release branches.  
+2. Checkout from the dev branch for feature implementation and raise a PR to dev.
