@@ -1,25 +1,18 @@
 # Mock Data Generation for Products in the Marketplace Backend
 
 ## Overview
-Generating mock product data is useful for testing APIs and developing features without requiring real data. This guide explains how to generate mock product data and load it into your marketplace backend built with Gin.
+Generating mock product data is useful for testing APIs and developing features without requiring real data. This brief guide explains on how to generate mock product data and load it into your marketplace backend built with Gin.
 
 ## 1. Place the Script Inside the Scripts Package
-Create a `scripts` package if it does not already exist and place the mock data generation script inside it.
+Create a `scripts` package if it does not already exist and move the mock data generation script from `resources/scripts` into it.
 
-## 2. Modify the Database
-Ensure that the generated mock product data is inserted into the database. Modify the script to establish a database connection and insert mock products into the relevant table.
+## 2. Call the Function from Main
+Modify your `main.go` file to call `GenerateMockProductsData(<numberOfProducts>)` from the `scripts` package once to populate the database with mock product data. Ensure that the generated mock product data is inserted into the database.
 
-## 3. Call the Function from Main
-Modify your `main.go` file to call `GenerateMockProductsData()` from the `scripts` package once to populate the database with mock product data.
-
-## 4. Start the Server
+## 3. Start the Server
 Run your Gin server:
 ```sh
 go run main.go
-```
-Now, access your mock product data at:
-```
-http://localhost:8080/products
 ```
 
 ## Conclusion
